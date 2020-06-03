@@ -15,25 +15,25 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 * TechNews : https://technews.tw/tn-rss/
 * iThome : https://www.ithome.com.tw/rss
 
-Google 台灣官方部落格 : http://feeds.feedburner.com/googleblog/tbjW
+* Google 台灣官方部落格 : http://feeds.feedburner.com/googleblog/tbjW
 
 # RSS English Tech news sources
-HackerNews : https://news.ycombinator.com/rss
-TechMeme : https://www.techmeme.com/feed.xml
-TechCrunch : https://techcrunch.com/feed/
-Wired : https://www.wired.com/rss/
-The Verge : https://www.theverge.com/rss/index.xml
-Digital Trend : https://www.digitaltrends.com/rss/
-The next web : https://thenextweb.com/feed/
-9to5Google : https://9to5google.com/feed/
-9to5Mac : https://9to5mac.com/feed/
+* HackerNews : https://news.ycombinator.com/rss
+* TechMeme : https://www.techmeme.com/feed.xml
+* TechCrunch : https://techcrunch.com/feed/
+* Wired : https://www.wired.com/rss/
+* The Verge : https://www.theverge.com/rss/index.xml
+* Digital Trend : https://www.digitaltrends.com/rss/
+* The next web : https://thenextweb.com/feed/
+* 9to5Google : https://9to5google.com/feed/
+* 9to5Mac : https://9to5mac.com/feed/
 
 -
-Business Insider : https://www.businessinsider.com/rss
+* Business Insider : https://www.businessinsider.com/rss
 
 -
-Google AI Blog : http://feeds.feedburner.com/blogspot/gJZg
-Google Developers Blog : http://feeds.feedburner.com/GDBcode
+* Google AI Blog : http://feeds.feedburner.com/blogspot/gJZg
+* Google Developers Blog : http://feeds.feedburner.com/GDBcode
 
 # RSS Others sources
 
