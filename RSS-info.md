@@ -28,12 +28,17 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 * 9to5Google : https://9to5google.com/feed/
 * 9to5Mac : https://9to5mac.com/feed/
 
--
+
+***
+
 * Business Insider : https://www.businessinsider.com/rss
 
--
+
+***
+
 * Google AI Blog : http://feeds.feedburner.com/blogspot/gJZg
 * Google Developers Blog : http://feeds.feedburner.com/GDBcode
+
 
 # RSS Others sources
 
