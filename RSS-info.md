@@ -35,7 +35,7 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 
 ***
 
-* Product Hunt : https://www.trendhunter.com/rss
+* Product Hunt : https://www.producthunt.com/feed?category=undefined
 * Business Insider : https://www.businessinsider.com/rss
 * Trend Hunter : https://www.trendhunter.com/rss
 
