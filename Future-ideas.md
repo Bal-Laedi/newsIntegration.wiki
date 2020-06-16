@@ -13,8 +13,8 @@
 
 # B2C 個人用戶 自定義資訊爬蟲系統
 通常很多資訊來源並未提供 Rss，必須自己以網頁爬蟲技術去獲取，但以 B2C 的模式無法像是 B2B 針對其一般客製化。
-預期建立一個可手動選取的爬蟲目標的 UI，再輸入指定網頁後，顯示網頁，並且可以互動如下，選取指定元素，並且設定名稱與顯示方式(爬蟲基本元素都可包含其中)
-![](file:///Users/partical7/Desktop/Screen%20Shot%202020-06-16%20at%2010.04.47%20PM.png)
+預期建立一個可手動選取的爬蟲目標的 UI，再輸入指定網頁後，顯示網頁，並且可以互動如下**紅匡**，選取指定元素，並且設定名稱與顯示方式(爬蟲基本元素都可包含其中)
+![](https://1.bp.blogspot.com/-6foptskyHgo/XujSVAXJ76I/AAAAAAAAvtI/AsdxJZvsBZUzxuHkgnDPUwa9WAuBnGgTQCLcBGAsYHQ/s1600/Screen%2BShot%2B2020-06-16%2Bat%2B10.04.47%2BPM.png)
 
 # 後續新聞追蹤系統
 No ideas so far.
