@@ -50,12 +50,14 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 
 
 # Design
+* SideBar : https://sidebar.io/
 * Designer News : https://www.designernews.co/
 * Behance : https://www.behance.net/
 * Dribbble : https://dribbble.com/
 * UX Planet : https://uxplanet.org/
 * UX Collective : https://uxdesign.cc/
 * Creative Bloq : https://www.creativebloq.com/
+* 99designer : https://99designs.com/blog/
 
 # Info
 * [用RSS訂閱YouTube：YouTube頻道網址轉RSS連結 / Get an RSS Feed for a YouTube Channel](http://blog.pulipuli.info/2017/04/rssyoutubeyoutuberss-get-rss-feed-for.html)
