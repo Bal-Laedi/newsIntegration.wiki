@@ -43,7 +43,8 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 
 * Google AI Blog : http://feeds.feedburner.com/blogspot/gJZg
 * Google Developers Blog : http://feeds.feedburner.com/GDBcode
-
+* MIT : http://news.mit.edu/rss
+* MIT Media Lab : https://www.media.mit.edu/ (http://news.mit.edu/rss/topic/media-lab)
 
 # RSS Others sources
 * 未來流通研究所：https://www.mirai.com.tw/rss
