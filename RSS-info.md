@@ -48,7 +48,7 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 
 ***
 
-* https://hackernoon.com/
+* Hacker Noon : https://hackernoon.com/
 
 
 
