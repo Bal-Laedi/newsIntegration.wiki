@@ -56,6 +56,10 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 * 未來流通研究所：https://www.mirai.com.tw/rss
 
 
+# PM
+* 產品三眼怪：https://medium.com/3pm-lab
+
+
 # Design
 * SideBar : https://sidebar.io/
 * Designer News : https://www.designernews.co/
