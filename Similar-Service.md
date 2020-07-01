@@ -10,3 +10,9 @@
 ![Volv4](https://lh3.googleusercontent.com/NcR9KhljSKmre3HmuvEsFayi0yBqliWv9KOudv4SzjZXGOYxaG34kDVzF61wZg1naA=w720-h310-rw)
 
 [Volv Official Web](https://www.volvmedia.com/)
+
+# Feedly
+[Feedly](https://feedly.com/i/welcome)
+
+# Flipboard
+[Flipboard](https://flipboard.com/)
