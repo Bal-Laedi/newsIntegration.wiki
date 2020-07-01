@@ -8,5 +8,4 @@
 ![Volv2](https://lh3.googleusercontent.com/Iu-pi_Kz3a0fiRZDYKxbxKcGGwOP_iRyp-BAA16W8d_y0Kh1uDyQRWtnowKTXy0QZaU=w720-h310-rw)
 ![Volv3](https://lh3.googleusercontent.com/HCMMdcAeCR5yqkj6QTCz7AV2Yb23rEgSZbGEgmPux-i6ekOiJfVjzuIsZqOyYOgpJ3U=w720-h310-rw)
 ![Volv4](https://lh3.googleusercontent.com/NcR9KhljSKmre3HmuvEsFayi0yBqliWv9KOudv4SzjZXGOYxaG34kDVzF61wZg1naA=w720-h310-rw)
-![Volv5](https://lh3.googleusercontent.com/isunOeJgkO4kA_KvE4k9Z81Y0aU_Q4tzbru-yWiKsA6h5gftK5plFIR7UxyFhTGWgOE=w720-h310-rw)
 [Volv Official Web](https://www.volvmedia.com/)
