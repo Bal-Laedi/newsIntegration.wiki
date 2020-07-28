@@ -1,12 +1,14 @@
 RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 
+連結不是 Rss Feed 者，則以刪除線~~新聞來源~~表示
+
 # RSS Chinese news sources
 * 數位時代 : https://www.bnext.com.tw/rss
 * Meet 創業小聚 : https://meet.bnext.com.tw/rss
 * T客邦 : https://www.techbang.com/pages/subscribe
 * 電腦王阿達 : https://www.kocpc.com.tw/feed
-* INSIDE : Not found
-* 電獺少女 : Not found
+* ~~INSIDE~~ : Not found
+* ~~電獺少女~~ : Not found
 * DQ 地球圖輯隊 : https://dq.yam.com/rss/
 * 癮科技 Cool3c : https://www.cool3c.com/rss (https://feeds.feedburner.com/cool3c-show)
 * 經理人 : https://www.managertoday.com.tw/rss
@@ -73,12 +75,12 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 * UX Collective : https://uxdesign.cc/feed
 
 ***
-* SideBar : https://sidebar.io/
-* Designer News : https://www.designernews.co/
-* Behance : https://www.behance.net/
-* Dribbble : https://dribbble.com/
-* Creative Bloq : https://www.creativebloq.com/
-* 99designer : https://99designs.com/blog/
+* ~~SideBar~~ : https://sidebar.io/
+* ~~Designer~~ News : https://www.designernews.co/
+* ~~Behance~~ : https://www.behance.net/
+* ~~Dribbble~~ : https://dribbble.com/
+* ~~Creative Bloq~~ : https://www.creativebloq.com/
+* ~~99designer~~ : https://99designs.com/blog/
 
 
 # Info
