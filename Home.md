@@ -4,7 +4,7 @@ Production: https://newsintegration.firebaseapp.com/
 
 Test Site: https://newstest-69e3b.web.app/
 
-Tag 格式
+Tag 格式:
 ServerName/WhatChangeName-UserName-202008171223 
 
 ***
