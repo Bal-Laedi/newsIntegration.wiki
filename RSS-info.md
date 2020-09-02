@@ -16,9 +16,7 @@ RSS 可取範圍：部落格、新聞網站、Vlog 播客、YouTube
 * ShoppingDesign : https://www.shoppingdesign.com.tw/rss
 * TechNews : https://technews.tw/tn-rss/
 * iThome : https://www.ithome.com.tw/rss
-
-
-* 翻轉教育 親子天下 X 教與學的對話 : https://flipedu.parenting.com.tw/
+* 創新拿鐵 : https://feeds.feedburner.com/startuplatte/uhfA
 
 
 ***
